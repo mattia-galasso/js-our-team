@@ -1,0 +1,66 @@
+/*! RESET */
+ul {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/*? GENERAL RULES */
+.font-Fredoka {
+  font-family: "Fredoka", sans-serif;
+  font-style: normal;
+}
+
+.margin-0 {
+  margin: 0;
+}
+
+/* HEADER */
+.title-header {
+  color: #e53170;
+  font-weight: 600;
+  margin: 3rem 0;
+}
+
+.lorem-header {
+  margin-bottom: 3rem;
+}
+
+/* CARD */
+.card-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.card-item {
+  width: 340px;
+  background-color: black;
+  display: flex;
+  gap: 15px;
+}
+
+.card-image {
+  width: 6rem;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.card-name {
+  font-weight: 800;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.card-mail {
+  color: #6dcbe3;
+}
