@@ -41,6 +41,7 @@
     <link rel="stylesheet" href="./css/style.css" />
 
     <!-- CUSTOM SCRIPT -->
+    <script src="./js/function.js" defer="true"></script>
     <script src="./js/script.js" defer="true"></script>
   </head>
   <body>
@@ -56,16 +57,45 @@
         </p>
       </header>
       <main>
-        <ul class="card-list">
-          <li class="card-item">
-            <img class="card-image" src="./img/male1.png" alt="Marco Bianchi" />
-            <div class="card-text">
-              <p class="card-name margin-0">Marco Bianchi</p>
-              <p class="card-role margin-0">Designer</p>
-              <a href="#" class="card-mail">marcobianchi@team.com</a>
+        <ul id="card-list" class="main-list"></ul>
+
+        <div class="form-container">
+          <form id="new-member-form" class="new-form">
+            <div class="form-input">
+              <label for="name-input">Nome</label>
+              <input id="name-input" name="name-input" type="text" required />
             </div>
-          </li>
-        </ul>
+            <div class="form-input">
+              <label for="role-input">Ruolo</label>
+              <input id="role-input" name="role-input" type="text" required />
+            </div>
+            <div class="form-input">
+              <label for="email-input">Email</label>
+              <input
+                id="email-input"
+                name="email-input"
+                type="email"
+                required
+              />
+            </div>
+            <div class="form-input">
+              <label for="img-input">Immagine</label>
+              <input
+                id="img-input"
+                name="img-input"
+                type="text"
+                value="img/male2.png"
+                required
+              />
+            </div>
+            <div class="buttons">
+              <button id="add-new-member" class="btn btn-success">
+                Aggiungi
+              </button>
+              <button type="reset" class="btn btn-danger">Annulla</button>
+            </div>
+          </form>
+        </div>
       </main>
     </div>
   </body>

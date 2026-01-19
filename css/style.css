@@ -30,7 +30,7 @@ a {
 }
 
 /* CARD */
-.card-list {
+.main-list {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -61,6 +61,34 @@ a {
   text-transform: uppercase;
 }
 
-.card-mail {
+.card-email {
   color: #6dcbe3;
+}
+
+/* FORM */
+.form-container {
+  margin: 3rem auto;
+  width: 40%;
+}
+
+.new-form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+}
+
+.form-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.buttons > button {
+  margin: 0 5px;
+  border-radius: 10px;
+  border: 1px solid grey;
 }
